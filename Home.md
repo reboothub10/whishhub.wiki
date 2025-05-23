@@ -16,7 +16,8 @@ Wish List creator:
 3. As a Wish List creator, I can add/view/update/delete wishes (items I want people to buy) in the selected Wishlist.
 - Each Wish will include a title, details (optional), a link to a specific item in the store (optional), and quantity.
 4. As a Wish List Creator, I can add Wishes manually or use a recommendation system to populate my Wishlist.
-5. As a Wish List Creator, I can generate and share a public link to the wishlist with anyone.
+5. As a Wish List Creator, I can add an item to the wishlist from a list of recommended items.
+6. As a Wish List Creator, I can generate and share a public link to the wishlist with anyone.
 
 Anonymous Wish List visitor:
 1. As an anonymous visitor, who has a public Wishlist URL, I can view the wishlist, including all the available and purchased items. 
