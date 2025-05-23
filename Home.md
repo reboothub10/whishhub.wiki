@@ -25,7 +25,7 @@ Anonymous Wish List visitor:
 
 Out of Scope:
 1. Actual item purchase or checkout functionality.
-2. As an event organizer - I can decide whether I want to see who got me gifts or make it a surprise.
+2. As an event organizer - I can toggle a list setting: whether I the names of the gift purchasers and purchased items are visible to me.
 3. For the MVP, only one person can create a list and many can see the list with the link, without logging in. TBD: To update the item status in the list (bought / available), people must share their name and email (only visible to the creator).
 	
 
