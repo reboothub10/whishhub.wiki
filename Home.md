@@ -1,11 +1,39 @@
 # Gift Recommendation System – Backend API & Data Science Overview
 
+
+## 🎯 Functional requirements
+
+My wishlist - get the gift for me!
+
+In the Minimum Viable Product scope:
+
+Wish List creator:
+1. As a Wish List Creator, I can sign up or log in and log out from WishUb with my selected user name and password.
+2. As a Wish List creator, I can create, view, manage and delete one or many wishlists.  
+- A new wishlist is created as an empty list.
+- I can create/update a list title and description (visible to others), select an occasion and an expiration date (or never expires).
+- I can mark the list as active or expired. When expired, others can still view the list, with a clear "Expired" label.
+3. As a Wish List creator, I can add/view/update/delete wishes (items I want people to buy) in the selected Wishlist.
+- Each Wish will include a title, details (optional), a link to a specific item in the store (optional), and quantity.
+4. As a Wish List Creator, I can add Wishes manually or use a recommendation system to populate my Wishlist.
+5. As a Wish List Creator, I can generate and share a public link to the wishlist with anyone.
+
+Anonymous Wish List visitor:
+1. As an anonymous visitor, who has a public Wishlist URL, I can view the wishlist, including all the available and purchased items. 
+2. As an anonymous visitor I can access the external link to the item in a store (when applicable).
+
+Out of Scope:
+1. Actual item purchase or checkout functionality.
+2. As an event organizer - I can decide whether I want to see who got me gifts or make it a surprise.
+3. For the MVP, only one person can create a list and many can see the list with the link, without logging in. TBD: To update the item status in the list (bought / available), people must share their name and email (only visible to the creator).
+	
+
+---
 ## 🎯 Purpose
 
 This backend supports a gift recommendation system. It uses a machine learning model trained on synthetic data to suggest gift ideas based on user group context and demographics. Backend APIs manage user registration, group creation, and provide gift suggestions via model inference or popularity-based logic.
 
 ---
-
 ## 📊 Data Science Module
 
 ### Training Dataset Fields:
