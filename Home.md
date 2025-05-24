@@ -75,7 +75,17 @@ This backend supports a gift recommendation system. It uses a machine learning m
 
 ---
 🧾 Clarification: Why Only These 3 Files Matter for Backend
+
 The backend only needs three files to generate gift predictions:
+
+gift_predictor.py – the script that makes predictions
+
+wishlist_model.pkl – the trained model file
+
+encoder.pkl – the encoder used during training for feature transformation
+
+These three are all you need to generate top 3 gift suggestions.
+
 
 gift_predictor.py – the script that makes predictions
 
